@@ -1,0 +1,12 @@
+# Welcome to the Dog-and-Gloom wiki!
+
+### Created By: Jehanna Fisher, Nathan Ely, Monica Monterrosa Morales Created On: 8/26/2026 Last Edited On: 9/4/2026
+
+## Overview
+We are creating a video game called Dog and Gloom. It will be a top down, pixel art, action RPG. The player will go from room to room, slaying monsters and working their way towards the evil witch that turned the townspeople into dogs. The player will be able to play with a keyboard and mouse or a controller. The player will be able to buy gear, level up their character, and interact with various NPCs in the hometown. We want our game to be a short, simple, and fun experience for players. By the end of this course, we hope to have at least a demo published for players.
+
+## Requirements
+Dogs and Gloom will be consoled based. The application will be developed using the engine Unity Editor. Version Control will be handled inside Unity’s built-in Version Control system and GitHub. The system will feature randomly generated dungeons, allowing for flexibility and efficiency when designing rooms. The project will not feature a traditional animated combat system but rather will focus on a custom code-based sword animation that will allow weapon designs to be integrated quickly and interchangeably. Team members will be assigned to a variety of tasks including but not limited to front-end coding, back-end coding, art, animations, asset intergradation, SFX, and user testing. Steps will be taken to ensure the code follows best practices and detailed comments to ensure a smooth collaboration system. We believe that Unity’s built-in Version Control will be essential to provide a flexible and reliable collaboration platform, making it the correct choice for this project.
+
+## Feasibility
+We believe our team can build a demo of Dogs and Gloom by the end of the course because we are keeping the game short and simple. We can divide the work into smaller tasks for each iteration, such as movement, combat, enemies, rooms, and NPCs. Our team has members who can work on coding, art, animation, sound, and testing. We also have the programs and equipment we need, including Unity, GitHub, and computers that can run the game. Some possible problems are bugs, version control conflicts, difficult features, or team members falling behind. To avoid these problems, we will communicate, test the game often, and complete the most important features first.
